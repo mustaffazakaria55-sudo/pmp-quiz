@@ -1,4 +1,4 @@
-const CACHE = 'pmpquiz-v3';
+const CACHE = 'pmpquiz-v4';
 const ASSETS = ['./','index.html','style.css','app.js','data/questions.js','manifest.webmanifest',
   'icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png',
   'img/ch6-q9.png','img/final-q11a.png','img/final-q11b.png'];
