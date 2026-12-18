@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PMP Quiz – 600+ Practice Questions</title>
+<meta name="description" content="Offline-ready PMP exam practice app with 600+ questions and explanations.">
+<meta name="theme-color" content="#0f3d5e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="top">
+  <button class="brand" id="homeBtn" aria-label="Home"><span class="logo">PMP</span><span class="bt">Quiz</span></button>
+  <div class="top-actions">
+    <button class="btn ghost sm" id="installBtn" hidden>Install</button>
+    <button class="btn ghost sm" id="browseBtn">Browse</button>
+    <button class="icon-btn" id="themeBtn" aria-label="Toggle theme" title="Theme">🌓</button>
+  </div>
+</header>
+<main id="app" tabindex="-1"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript><p style="padding:2rem">This app needs JavaScript enabled.</p></noscript>
+<script src="data/questions.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

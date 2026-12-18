@@ -1,0 +1,16 @@
+{
+  "name": "PMP Quiz – 600+ Practice Questions",
+  "short_name": "PMP Quiz",
+  "description": "Offline PMP exam practice with explanations.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f3d5e",
+  "theme_color": "#0f3d5e",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
