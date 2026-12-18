@@ -281,7 +281,26 @@ document.addEventListener('keydown', e => {
 });
 window.addEventListener('pagehide', () => { const s = ses(); if (s && s.tick) { s.used = usedSecs(); s.tick = 0; } save(); });
 
+/* ---------- welcome pop-up ---------- */
+function showWelcome() {
+  try { if (sessionStorage.getItem('pmpquiz.welcome')) return; } catch (e) {}
+  const m = document.createElement('div');
+  m.className = 'modal'; m.setAttribute('role', 'dialog'); m.setAttribute('aria-modal', 'true'); m.setAttribute('aria-labelledby', 'wtitle');
+  m.innerHTML = `<div class="box">
+    <h2 id="wtitle">Welcome 👋</h2>
+    <p>Hi, thank you for visiting this website. I’m Mustaffa, the developer of this simple project, and I’d like to let you know that this website does not store any of your personal data. Your progress stays only on your own device.</p>
+    <p>All the question material is not entirely mine. Credit goes to Andrew N. Ramdayal for preparing these PMP exam preparation questions.</p>
+    <p>Please connect with me on LinkedIn:<br><a href="https://www.linkedin.com/in/ahmad-mustaffa-b00b231a9/" target="_blank" rel="noopener noreferrer">linkedin.com/in/ahmad-mustaffa-b00b231a9</a></p>
+    <div class="row" style="justify-content:flex-end;margin-top:1rem"><button class="btn" id="wcont">Continue</button></div></div>`;
+  document.body.appendChild(m);
+  const close = () => { try { sessionStorage.setItem('pmpquiz.welcome', '1'); } catch (e) {} m.remove(); document.removeEventListener('keydown', esc2); };
+  const esc2 = e => { if (e.key === 'Escape') close(); };
+  document.addEventListener('keydown', esc2);
+  $('#wcont', m).onclick = close; $('#wcont', m).focus();
+}
+
 /* ---------- boot ---------- */
 if (S.session && S.session.tick) S.session.tick = 0;
 renderHome();
+showWelcome();
 })();
